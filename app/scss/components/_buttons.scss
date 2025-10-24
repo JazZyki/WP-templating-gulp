@@ -1,0 +1,21 @@
+@use 'abstract' as *;
+
+a, 
+button {
+    &.btn {
+        background-color: transparent;
+        border: 2px solid $col-text;
+        color: $col-text;
+        font-weight: 600;
+        padding: 0.5rem 1.5rem;
+        border-radius: 5rem;
+
+        &-primary {
+            &:hover {
+                background-color: $col-primary;
+                border-color: $col-primary;
+                color: $col-background;
+            }
+        }
+    }
+}
